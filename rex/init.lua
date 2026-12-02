@@ -15,5 +15,6 @@ rex.bind("ctrl+a>shift+'", 'pane.split', { direction = 'down' })
 rex.bind('ctrl+a>z', 'pane.zoom')
 rex.bind('ctrl+a>x', 'pane.close')
 rex.bind('ctrl+a>o', 'pane.focus_next')
+rex.bind('ctrl+a>[', 'pane.copy_mode.enter')
 
 rex.bind('ctrl+a>ctrl+a', 'pane.send_key', { key = 'ctrl+a' })
