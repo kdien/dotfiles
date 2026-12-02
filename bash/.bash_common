@@ -7,6 +7,21 @@ shopt -s direxpand
 # for some reason only "\C-@" works for binding
 bind '"\C-@": alias-expand-line'
 
+# Rex workaround until bug is fixed
+if [[ $- == *i* ]]; then
+  __rex_push_scrollback() {
+    local n=$((${LINES:-$(tput lines)} - 1))
+    if [[ -n $REX_BLOCK ]] && ((n > 0)); then
+      local nl
+      printf -v nl '%*s' "$n" ''             # n spaces
+      printf '%s' "${nl// /$'\n'}" >/dev/tty # spaces -> newlines
+    fi
+  }
+  bind -x '"\e[9001~": __rex_push_scrollback' # hidden key: push to scrollback
+  bind '"\e[9002~": clear-screen'             # hidden key: readline's clear
+  bind '"\C-l": "\e[9001~\e[9002~"'           # Ctrl-L runs both, in order
+fi
+
 case "$OSTYPE" in
   darwin*)
     RUN_OS=macOS
