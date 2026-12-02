@@ -1,6 +1,8 @@
 rex.unbind('ctrl+d')
 rex.unbind('ctrl+v')
 
+rex.bind('ctrl+a>k', 'session.switch')
+
 rex.bind('ctrl+a>shift+9', 'session.previous')
 rex.bind('ctrl+a>shift+0', 'session.next')
 
