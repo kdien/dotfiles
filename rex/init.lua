@@ -1,5 +1,10 @@
-rex.unbind('ctrl+d')
-rex.unbind('ctrl+v')
+-- package.config is a built-in string whose first character is the path separator
+local is_windows = package.config:sub(1, 1) == '\\'
+
+if is_windows then
+  rex.unbind('ctrl+d')
+  rex.unbind('ctrl+v')
+end
 
 rex.bind('ctrl+a>k', 'session.switch')
 
