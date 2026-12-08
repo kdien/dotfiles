@@ -1,0 +1,53 @@
+/* GitHub dark dimmed: Primer's dark_dimmed colors, built on mddog's github-dark. */
+:root {
+  --mddog-base: github-dark;
+
+  /* The terminal chrome */
+  --mddog-bg: #212830;
+  --mddog-fg: #adbac7;
+  --mddog-fg-muted: #9198a1;
+  --mddog-fg-bright: #d1d7e0;
+  --mddog-selection-bg: #2a313c;
+  --mddog-bar-bg: #262c36;
+  --mddog-border: #3d444d;
+  --mddog-skeleton: #2d333b;
+
+  /* The page */
+  --mddog-text: #d1d7e0;
+  --mddog-text-muted: #9198a1;
+  --mddog-heading: #d1d7e0;
+  --mddog-link: #478be6;
+  --mddog-accent: #316dca;
+  --mddog-code-bg: #2f363e;
+  --mddog-pre-bg: #262c36;
+  --mddog-alt-bg: #262c36;
+  --mddog-rule: #3d444d;
+  --mddog-text-selection: #294a7d;
+  --mddog-alert-note: #478be6;
+  --mddog-alert-tip: #57ab5a;
+  --mddog-alert-important: #986ee2;
+  --mddog-alert-warning: #c69026;
+  --mddog-alert-caution: #e5534b;
+  --mddog-alert-note-bar: #316dca;
+  --mddog-alert-tip-bar: #347d39;
+  --mddog-alert-important-bar: #8256d0;
+  --mddog-alert-warning-bar: #966600;
+  --mddog-alert-caution-bar: #c93c37;
+  --mddog-diff-add-bg: #273834;
+  --mddog-diff-del-bg: #3e2e34;
+  --mddog-button-bg: #2a313c;
+
+  /* Code (Primer prettylights, dark_dimmed) */
+  --mddog-pl-comment: #9198a1;
+  --mddog-pl-keyword: #f47067;
+  --mddog-pl-string: #96d0ff;
+  --mddog-pl-constant: #6cb6ff;
+  --mddog-pl-entity: #dcbdfb;
+  --mddog-pl-inserted: #b4f1b4;
+  --mddog-pl-deleted: #ffd8d3;
+  --mddog-pl-variable: #f69d50;
+  --mddog-pl-tag: #8ddb8c;
+
+  /* Type */
+  --mddog-font-code: Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+}

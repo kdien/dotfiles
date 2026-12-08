@@ -1,0 +1,5 @@
+/* GitHub light with a custom code font. */
+:root {
+  --mddog-base: github-light;
+  --mddog-font-code: Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+}
