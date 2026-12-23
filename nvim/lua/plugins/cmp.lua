@@ -19,7 +19,7 @@ return {
       completion = {
         menu = {
           auto_show = true,
-          border = os.getenv('TERMINAL_THEME') == 'light' and 'rounded' or 'none',
+          border = 'none',
           draw = {
             columns = {
               { 'label' },
@@ -43,7 +43,7 @@ return {
         documentation = {
           auto_show = true,
           window = {
-            border = os.getenv('TERMINAL_THEME') == 'light' and 'rounded' or 'none',
+            border = 'none',
           },
         },
         list = {
