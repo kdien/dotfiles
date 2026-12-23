@@ -2,8 +2,7 @@
 local is_windows = package.config:sub(1, 1) == '\\'
 
 if is_windows then
-  rex.unbind('ctrl+d')
-  rex.unbind('ctrl+v')
+  rex.unbind('alt+.')
 end
 
 rex.bind('ctrl+a>k', 'session.switch')
