@@ -5,7 +5,11 @@ require('main.autocmd')
 require('main.user_commands')
 require('main.statusline')
 
-vim.cmd('colorscheme codedark')
+if os.getenv('TERMINAL_THEME') == 'light' then
+  vim.cmd('colorscheme codelight')
+else
+  vim.cmd('colorscheme codedark')
+end
 
 -- Load local config
 local local_conf = vim.fn.expand('$HOME/.config/nvim.local')
