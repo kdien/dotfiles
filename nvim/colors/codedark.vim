@@ -167,7 +167,7 @@ call <sid>hi('StatusLineNC', s:cdNone, s:cdLeftDark, 'none', {})
 call <sid>hi('TabLine', s:cdNone, s:cdTabOther, 'none', {})
 call <sid>hi('TabLineFill', s:cdNone, s:cdTabOutside, 'none', {})
 call <sid>hi('TabLineSel', s:cdNone, s:cdTabCurrent, 'none', {})
-call <sid>hi('Title', s:cdNone, s:cdNone, 'bold', {})
+call <sid>hi('Title', s:cdNone, s:cdNone, 'none', {})
 call <sid>hi('Visual', s:cdNone, s:cdSelection, 'none', {})
 hi! link VisualNOS Visual
 call <sid>hi('WarningMsg', s:cdOrange, s:cdNone, 'none', {})
@@ -272,11 +272,11 @@ if has("nvim")
     call <sid>hiTS('@variable', 'TSVariable', s:cdNone, {}, 'none', {})
     call <sid>hiTS('@variable.builtin', 'TSVariableBuiltin', s:cdNone, {}, 'none', {})
     " Text
-    call <sid>hiTS('@text', 'TSText', s:cdNone, s:cdNone, 'bold', {})
-    call <sid>hiTS('@text.strong', 'TSStrong', s:cdNone, s:cdNone, 'bold', {})
+    call <sid>hiTS('@text', 'TSText', s:cdNone, s:cdNone, 'none', {})
+    call <sid>hiTS('@text.strong', 'TSStrong', s:cdNone, s:cdNone, 'none', {})
     call <sid>hiTS('@text.emphasis', 'TSEmphasis', s:cdYellowOrange, s:cdNone, 'italic', {})
     call <sid>hiTSlink('@text.underline', 'TSUnderline', 'Underlined')
-    call <sid>hiTS('@text.title', 'TSTitle', s:cdBlue, {}, 'bold', {})
+    call <sid>hiTS('@text.title', 'TSTitle', s:cdBlue, {}, 'none', {})
     call <sid>hiTS('@text.literal', 'TSLiteral', s:cdOrange, {}, 'none', {})
     call <sid>hiTS('@text.uri', 'TSURI', s:cdOrange, {}, 'none', {})
     " Tags
@@ -298,15 +298,15 @@ if has("nvim")
 endif
 
 " MARKDOWN (built-in)
-call <sid>hi('markdownH1', s:cdBlue, {}, 'bold', {})
+call <sid>hi('markdownH1', s:cdBlue, {}, 'none', {})
 hi! link markdownH2 markdownH1
 hi! link markdownH3 markdownH1
 hi! link markdownH4 markdownH1
 hi! link markdownH5 markdownH1
 hi! link markdownH6 markdownH1
 call <sid>hi('markdownHeadingDelimiter', s:cdBlue, {}, 'none', {})
-call <sid>hi('markdownBold', s:cdBlue, {}, 'bold', {})
-call <sid>hi('markdownRule', s:cdBlue, {}, 'bold', {})
+call <sid>hi('markdownBold', s:cdBlue, {}, 'none', {})
+call <sid>hi('markdownRule', s:cdBlue, {}, 'none', {})
 call <sid>hi('markdownCode', s:cdOrange, {}, 'none', {})
 hi! link markdownCodeDelimiter markdownCode
 call <sid>hi('markdownFootnote', s:cdOrange, {}, 'none', {})
@@ -319,10 +319,10 @@ call <sid>hi('markdownEscape', s:cdYellowOrange, {}, 'none', {})
 call <sid>hi("asciidocAttributeEntry", s:cdYellowOrange, {}, 'none', {})
 call <sid>hi("asciidocAttributeList", s:cdBlue, {}, 'none', {})
 call <sid>hi("asciidocAttributeRef", s:cdYellowOrange, {}, 'none', {})
-call <sid>hi("asciidocHLabel", s:cdBlue, {}, 'bold', {})
+call <sid>hi("asciidocHLabel", s:cdBlue, {}, 'none', {})
 call <sid>hi("asciidocListingBlock", s:cdOrange, {}, 'none', {})
 call <sid>hi("asciidocMacroAttributes", s:cdYellowOrange, {}, 'none', {})
-call <sid>hi("asciidocOneLineTitle", s:cdBlue, {}, 'bold', {})
+call <sid>hi("asciidocOneLineTitle", s:cdBlue, {}, 'none', {})
 call <sid>hi("asciidocPassthroughBlock", s:cdBlue, {}, 'none', {})
 call <sid>hi("asciidocQuotedMonospaced", s:cdOrange, {}, 'none', {})
 call <sid>hi("asciidocTriplePlusPassthrough", s:cdYellow, {}, 'none', {})
