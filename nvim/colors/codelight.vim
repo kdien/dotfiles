@@ -49,11 +49,13 @@ let s:muted       = {'gui': '#777777', 'cterm': '08',   'cterm256': '243'}
 let s:selection   = {'gui': '#bfdbfe', 'cterm': '12',   'cterm256': '153'}
 
 " Syntax (Alabaster / VS Code Light+ inspired)
-let s:blue   = {'gui': '#325cc0', 'cterm': '04', 'cterm256': '25'}
-let s:green  = {'gui': '#448c27', 'cterm': '02', 'cterm256': '28'}
-let s:red    = {'gui': '#aa3731', 'cterm': '01', 'cterm256': '124'}
-let s:amber  = {'gui': '#cb9000', 'cterm': '03', 'cterm256': '172'}
-let s:teal   = {'gui': '#0083b2', 'cterm': '06', 'cterm256': '31'}
+let s:blue      = {'gui': '#325cc0', 'cterm': '04', 'cterm256': '25'}
+let s:green     = {'gui': '#448c27', 'cterm': '02', 'cterm256': '28'}
+let s:sea_green = {'gui': '#098658', 'cterm': '02', 'cterm256': '29'}
+let s:red       = {'gui': '#aa3731', 'cterm': '01', 'cterm256': '124'}
+let s:amber     = {'gui': '#cb9000', 'cterm': '03', 'cterm256': '172'}
+let s:ochre     = {'gui': '#795e26', 'cterm': '03', 'cterm256': '94'}
+let s:teal      = {'gui': '#0083b2', 'cterm': '06', 'cterm256': '31'}
 
 " Search & Diff
 let s:search      = {'gui': '#fde68a', 'cterm': '11', 'cterm256': '222'}
@@ -124,11 +126,11 @@ call <sid>hi('Comment',        s:green, {}, 'none', {})
 call <sid>hi('Constant',       s:front, {}, 'none', {})
 call <sid>hi('String',         s:red,   {}, 'none', {})
 call <sid>hi('Character',      s:red,   {}, 'none', {})
-call <sid>hi('Number',         s:front, {}, 'none', {})
-call <sid>hi('Boolean',        s:blue,  {}, 'none', {})
+call <sid>hi('Number',         s:sea_green, {}, 'none', {})
+call <sid>hi('Boolean',        s:blue,      {}, 'none', {})
 hi! link Float Number
-call <sid>hi('Identifier',     s:front, {}, 'none', {})
-call <sid>hi('Function',       s:front, {}, 'none', {})
+call <sid>hi('Identifier',     s:front,     {}, 'none', {})
+call <sid>hi('Function',       s:ochre,     {}, 'none', {})
 call <sid>hi('Statement',      s:blue,  {}, 'none', {})
 call <sid>hi('Conditional',    s:blue,  {}, 'none', {})
 call <sid>hi('Repeat',         s:blue,  {}, 'none', {})
@@ -186,13 +188,13 @@ if has("nvim")
     hi! link @field Normal
     hi! link @parameter Normal
 
-    hi! link @function Normal
-    hi! link @function.builtin Normal
-    hi! link @function.call Normal
-    hi! link @function.macro Normal
-    hi! link @method Normal
-    hi! link @method.call Normal
-    hi! link @constructor Normal
+    hi! link @function Function
+    hi! link @function.builtin Function
+    hi! link @function.call Function
+    hi! link @function.macro Function
+    hi! link @method Function
+    hi! link @method.call Function
+    hi! link @constructor Function
 
     hi! link @keyword Keyword
     hi! link @keyword.coroutine Keyword
